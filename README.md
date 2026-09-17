@@ -18,7 +18,7 @@ This project demonstrates a container monitoring system using:
 - Instant notification via Telegram bot
 
 # Technologies Used:
-- aws colud service for vm creation(Ubuntu)
+- aws cloud service for vm creation(Ubuntu)
 - Docker
 - Prometheus
 - Grafana
